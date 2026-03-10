@@ -1,0 +1,131 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #222;
+  background: #fff;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* Header */
+.site-header {
+  border-bottom: 1px solid #e5e5e5;
+  padding: 1rem 0;
+}
+
+.site-header .container {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.site-title {
+  font-weight: 700;
+  font-size: 1.125rem;
+  color: #222;
+  text-decoration: none;
+}
+
+.site-nav {
+  display: flex;
+  gap: 1.25rem;
+}
+
+.site-nav a {
+  color: #555;
+  text-decoration: none;
+  font-size: 0.9375rem;
+}
+
+.site-nav a:hover,
+.site-nav a.active {
+  color: #222;
+}
+
+/* Main */
+.site-main {
+  padding: 3rem 0;
+}
+
+/* Hero */
+.hero {
+  margin-bottom: 3rem;
+}
+
+.hero h1 {
+  font-size: 2.25rem;
+  margin: 0 0 1rem;
+  line-height: 1.2;
+}
+
+.hero-text {
+  color: #555;
+  font-size: 1.125rem;
+}
+
+/* Page */
+.page h1 {
+  font-size: 2rem;
+  margin: 0 0 1.5rem;
+  line-height: 1.2;
+}
+
+.page-text {
+  color: #333;
+}
+
+.page-text p {
+  margin: 0 0 1rem;
+}
+
+/* Page list */
+.page-list h2 {
+  font-size: 1.25rem;
+  margin: 0 0 0.75rem;
+}
+
+.page-list ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.page-list li {
+  border-top: 1px solid #e5e5e5;
+  padding: 0.625rem 0;
+}
+
+.page-list li:last-child {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.page-list a {
+  color: #222;
+  text-decoration: none;
+}
+
+.page-list a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+.site-footer {
+  border-top: 1px solid #e5e5e5;
+  padding: 1.5rem 0;
+  color: #888;
+  font-size: 0.875rem;
+}
+
+.site-footer p {
+  margin: 0;
+}
